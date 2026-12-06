@@ -104,6 +104,8 @@ a:hover{text-decoration:underline}
 @media(max-width:430px){.brand__txt small{display:none}.brand__mark{width:34px;height:34px}}
 .appbar__prog{display:flex;align-items:center;gap:10px;margin-inline-start:auto}
 .appbar__pct{font-size:.84rem;font-weight:800;color:var(--brand-strong);font-variant-numeric:tabular-nums}
+.appbar__pill{display:inline-flex;align-items:center;gap:6px;padding:5px 11px;border-radius:99px;border:1px solid var(--brand-soft-2);
+  background:var(--brand-soft);color:var(--brand-strong);font-size:.78rem;font-weight:800;white-space:nowrap}
 .appbar__bar{width:96px;height:6px;border-radius:99px;background:var(--brand-soft-2);overflow:hidden;box-shadow:inset 0 1px 2px rgba(7,83,71,.14)}
 .appbar__bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#12907A,#0B6B5A);transition:width .45s var(--ease)}
 @media(max-width:460px){.appbar__bar{width:52px}}
@@ -579,6 +581,100 @@ textarea:disabled{background:var(--surface-2);color:var(--ink-3)}
 .lockpage__bar,.lockpage__acts{grid-column:1/-1}
 .lockpage__acts{display:flex;flex-wrap:wrap;gap:10px}
 
+/* ---------- المرحلة صفر: أيام ---------- */
+.steps-meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.d0days{display:grid;gap:14px}
+.d0day{border:1px solid var(--line);background:var(--surface);border-radius:var(--r-lg);box-shadow:var(--e1);overflow:hidden;scroll-margin-top:86px}
+.d0day.is-now{border-color:var(--brand-soft-2);box-shadow:0 0 0 1px var(--brand-soft-2),var(--e1)}
+.d0day.is-done{background:var(--surface-2)}
+.d0day__head{display:flex;align-items:flex-start;gap:12px;padding:14px 16px;border-bottom:1px solid var(--surface-3)}
+.d0day__n{display:grid;place-items:center;width:32px;height:32px;flex:none;border-radius:9px;background:var(--surface-3);color:var(--ink-2);
+  font-weight:800;font-size:.92rem;font-variant-numeric:tabular-nums}
+.d0day.is-now .d0day__n{background:var(--brand);color:#fff;box-shadow:0 2px 6px rgba(7,83,71,.26)}
+.d0day.is-done .d0day__n{background:var(--brand-soft);color:var(--brand-strong)}
+.d0day__txt{flex:1;min-width:0}
+.d0day__k{margin:0 0 2px;font-size:.74rem;font-weight:800;color:var(--ink-4);letter-spacing:.01em}
+.d0day__txt h2{font-size:1.04rem;margin:0 0 3px;line-height:1.45}
+.d0day__why{margin:0;font-size:.86rem;color:var(--ink-2);line-height:1.7}
+.d0day__body{padding:12px 16px 16px;display:grid;gap:12px}
+.d0sec__head{display:flex;align-items:center;gap:7px;font-size:.84rem;color:var(--ink-2);margin-bottom:2px}
+.d0sec__head>.i{color:var(--brand);width:17px;height:17px}
+.d0sec__head b{font-size:.86rem;color:var(--ink)}
+.d0sec__head .chip{margin-inline-start:auto}
+
+/* صفوف الفيديو */
+.d0v{display:flex;gap:10px;align-items:flex-start;padding:8px;border:1px solid var(--line);border-radius:var(--r-md);background:var(--surface-2)}
+.d0v.is-done{border-color:var(--brand-soft-2);background:#F5FBF8}
+.d0v__img{position:relative;flex:none;width:104px;aspect-ratio:16/9;border-radius:9px;overflow:hidden;background:#0A1412}
+.d0v__img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%}
+.d0v__play{position:absolute;inset:0;display:grid;place-items:center;color:#fff;background:rgba(6,24,21,.3);opacity:.9}
+.d0v__play .i{width:26px;height:26px}
+.d0v__b{flex:1;min-width:0;display:grid;gap:4px}
+.d0v__t{font-size:.86rem;line-height:1.5;font-weight:700}
+.d0v__n{font-size:.76rem;color:var(--ink-3);line-height:1.6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.d0v__f{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:2px}
+@media(min-width:640px){
+ .d0v__img{width:148px}
+ .d0v__n{-webkit-line-clamp:3}
+}
+
+/* أسئلة اختيار */
+.d0quiz,.d0task{display:grid;gap:8px}
+.mcq{border:1px solid var(--line);border-radius:var(--r-md);padding:10px 12px;background:var(--surface)}
+.mcq.is-ok{border-color:var(--brand-soft-2);background:#F5FBF8}
+.mcq.is-bad{border-color:#F0CFC9;background:#FEF7F5}
+.mcq__q{margin:0 0 8px;font-size:.86rem;font-weight:700;line-height:1.6}
+.mcq__opts{display:grid;gap:6px}
+.mcq__opt{font:inherit;font-size:.82rem;text-align:start;padding:9px 11px;border-radius:10px;border:1px solid var(--line);
+  background:var(--surface-2);color:var(--ink-2);cursor:pointer;min-height:40px;line-height:1.5;
+  transition:background var(--dur) var(--ease),border-color var(--dur) var(--ease),color var(--dur) var(--ease)}
+.mcq__opt:hover{background:var(--surface-3);border-color:var(--line-2);color:var(--ink)}
+.mcq__opt.is-ok{background:var(--brand-soft);border-color:var(--brand-soft-2);color:#064238;font-weight:700}
+.mcq__opt.is-bad{background:var(--danger-soft);border-color:#F0CFC9;color:#7A1F18}
+.mcq__opt.is-dim{opacity:.5}
+.mcq__opt:disabled{cursor:default}
+.mcq__why{margin:8px 0 0;font-size:.79rem;line-height:1.7;color:var(--ink-3);border-inline-start:3px solid var(--brand-soft-2);padding-inline-start:8px}
+
+/* مهمة */
+.d0task{border:1px solid var(--line);border-radius:var(--r-md);padding:12px;background:var(--surface)}
+.d0task.is-done{border-color:var(--brand-soft-2);background:#F5FBF8}
+.d0task__t{margin:0;font-size:.88rem;font-weight:700;line-height:1.6}
+.d0task__verify{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:.78rem;color:var(--ink-3);margin-top:8px}
+.d0task__verify code{background:#0F2E29;color:#CFEDE4;padding:3px 8px;border-radius:7px;font-family:var(--font-mono);font-size:.76rem;direction:ltr}
+.d0task__f{margin-top:10px}
+
+/* أسئلة المقابلة */
+.d0iq{border:1px solid var(--line);border-radius:var(--r-md);padding:6px 12px;background:var(--surface-2)}
+.d0iq>summary{font-size:.84rem}
+.iq{padding:8px 0;border-bottom:1px solid var(--surface-3)}
+.iq:last-child{border-bottom:0;padding-bottom:0}
+.iq__q{margin:0 0 4px;font-size:.85rem;font-weight:700;line-height:1.6}
+.iq__a{margin:0;font-size:.82rem;color:var(--ink-2);line-height:1.75}
+
+/* البوابة */
+.gate__skip{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:10px;padding-top:10px;border-top:1px dashed rgba(138,94,12,.28)}
+.gate.is-open .gate__skip{border-top-color:var(--brand-soft-2)}
+.gate__skip .linkbtn{font-weight:700;color:var(--ink-2)}
+.gate__skip .hint{flex:1;min-width:160px}
+
+/* خريطة المسار المقفولة */
+.mgroup__why{margin:0 0 8px;font-size:.79rem;color:var(--ink-3);line-height:1.6}
+.mgroup.is-gated .mgroup__body{padding:8px 10px 10px}
+.mgroup.is-gated .wk{min-height:44px;padding:8px 10px}
+.mgroup.is-gated .wk__m{font-size:.72rem;color:var(--ink-4)}
+
+/* شرح النقط: سهم في الآخر مش حرف سايب */
+.pcard details.explain>summary{justify-content:space-between;font-size:.82rem;color:var(--brand-strong);min-height:34px;padding:4px 0}
+.pcard details.explain>summary::before{display:none}
+.pcard details.explain>summary::after{content:"";width:7px;height:7px;flex:none;border-inline-end:1.8px solid currentColor;border-bottom:1.8px solid currentColor;transform:rotate(45deg);transition:transform var(--dur) var(--ease)}
+.pcard details.explain[open]>summary::after{transform:rotate(225deg)}
+.d0day__skip{margin-top:6px;font-size:.78rem;color:var(--ink-3);padding:2px 0;text-decoration:underline}
+.d0day__skip:hover{color:var(--brand-strong)}
+.gate__count{font-size:.9rem;font-weight:800;margin:0 0 8px;color:var(--ink);font-variant-numeric:tabular-nums}
+.gate.is-open .gate__count{color:#064238}
+.lockpage .gate__count{color:#EAF3F0;margin:0 0 8px}
+.lockpage .bar{background:rgba(255,255,255,.14);box-shadow:none}
+
 /* ==========================================================================
    Motion + remaining layout
    ========================================================================== */
@@ -666,11 +762,110 @@ const ARF={id:'ar-found',title:'الأساس العربي — قائمة DolfinE
   {vid:'6f2i70oVuiY',url:'https://www.youtube.com/watch?v=6f2i70oVuiY',title:'(10) تيرافورم للمبتدئين',opt:true,ext:false,noembed:false,start:0,cmds:[],scenes:[],iq:[],note:'Terraform في 3 ساعات: providers وstate وmodules. ده أساس الأسابيع اللي فيها البنية كود.'}
  ]};
 /* ==========================================================================
+   المرحلة صفر — خطة الأساس العربي مقسومة على أيام
+   (بيانات خطة جديدة بناها الوكيل؛ مش من منهج المستخدم)
+   vids = فهارس داخل ARF.videos
+   ========================================================================== */
+const D0={days:[
+{id:'d0-1',t:'الخريطة والملفات',dur:'حوالي 40 دقيقة',why:'تعرف المسار كله بيمشي إزاي، وتتعامل مع الملفات والمجلدات من التيرمنال بدل الماوس. من غير دي مفيش حاجة بعدها هتترسخ.',vids:[0,1],
+ qs:[
+  {q:'إيه الفرق الأساسي بين المسار المطلق والمسار النسبي؟',opts:['المطلق بيبدأ من جذر النظام، والنسبي من المكان اللي انت واقف فيه','المطلق أسرع في التنفيذ والنسبي أبطأ','النسبي بيشتغل على لينكس بس والمطلق على ويندوز بس'],ok:0,why:'المطلق زي /etc/nginx أو C:\\Windows، والنسبي زي ./config أو ../logs، وبيفضل متعلق بالمجلد الحالي.'},
+  {q:'عندك مجلد فيه ملفات كتير وعايز تعرف منهي الأكبر بسرعة. أنهي أمر أنسب؟',opts:['ls -lh','pwd','whoami'],ok:0,why:'ls -lh بيعرض الحجم بصيغة مقروءة (K وM وG) جنب كل ملف، فتقدر تقارن بسرعة.'},
+  {q:'ليه مهندس الكلاود محتاج يفهم الشبكات قبل السحابة؟',opts:['لأن أغلب مشاكل الإنتاج بتبدأ من الشبكة والـDNS','لأن الشهادات بتسأل عنها وبس','مش محتاج، السحابة بتخفي الشبكة'],ok:0,why:'السحابة شبكة فوق شبكة. لو مش فاهم IP وDNS وrouting هتقعد تخمّن في أي عطل.'}],
+ task:{t:'رتّب مجلد مشروع صغير بالأوامر',steps:['افتح التيرمنال (على ويندوز: Git Bash أو WSL)','اعمل مجلد اسمه my-project وجواه 3 مجلدات: src وlogs وdocs','اطبع الشجرة كلها بأمر واحد: ls -R','انسخ أي ملف جوه docs واعرض حجمه بـ ls -lh'],verify:'ls -R',submit:'صورة لمخرجات ls -R'},
+ iq:[
+  {q:'إيه الفرق بين مهندس كلاود ومهندس سيرفرات تقليدي؟',a:'التقليدي بيتعامل مع جهاز ثابت بيعرف كل تفاصيله. الكلاود بيتعامل مع موارد بتتعرف بالكود وبتتغير، والمسؤولية بتبقى على الأتمتة والمراقبة والتكلفة مش على جهاز واحد.'},
+  {q:'سيرفر مش راضي تتوصل بيه بالـSSH. أول حاجة تعملها إيه؟',a:'من بره لبره: الأمن والشبكة الأول (security group أو firewall والـIP والـport)، بعدين السيرفر شغال ولا لأ، بعدين خدمة SSH نفسها، وأخيرًا اللوجز. الترتيب بيوفر وقت كبير.'}]},
+
+{id:'d0-2',t:'تكنولوجيا المعلومات والشبكات',dur:'حوالي ساعتين ونص · على جلستين',why:'الفيديو الأطول في القائمة وأهم واحد للمقابلات: TCP/IP والـDNS والـsubnetting والسحابة من الصفر.',vids:[2],
+ qs:[
+  {q:'DNS بيعمل إيه بالظبط؟',opts:['بيترجم اسم الدومين لعنوان IP','بيشفّر الترافيك بينك وبين السيرفر','بيوزّع الحمل بين السيرفرات'],ok:0,why:'DNS هو دفتر التليفونات بتاع الإنترنت: اسم سهل للبني آدم، وعنوان IP للجهاز.'},
+  {q:'إيه الفرق بين TCP وUDP؟',opts:['TCP بيتأكد إن كل البيانات وصلت بالترتيب، وUDP أسرع ومش مضمون','UDP آمن وTCP مش آمن','مفيش فرق حقيقي، الاتنين نفس الحاجة'],ok:0,why:'TCP بيعمل handshake وترتيب وإعادة إرسال. UDP بيرمي البيانات ويمشي، وعشان كده بيتستخدم في الـDNS والـstreaming والألعاب.'},
+  {q:'الـsubnet mask بيحدد إيه؟',opts:['أنهي جزء من الـIP هو الشبكة وأنهي جزء هو الجهاز','سرعة الاتصال بالإنترنت','اسم الدومين بتاع الشبكة'],ok:0,why:'القناع بيفصل جزء الشبكة من جزء الجهاز، وعليه بيتحدد مين يقدر يكلم مين مباشرة ومين محتاج gateway.'}],
+ task:{t:'قيس شبكتك وسجّل الفرق',steps:['اعرف عنوان جهازك: ipconfig على ويندوز أو ip a على لينكس وماك','اعرف الـgateway والـDNS: ipconfig /all','جرّب ping 8.8.8.8','جرّب بعدها ping google.com'],verify:'ping google.com',submit:'اكتب في سطرين: لو الأول نجح والتاني فشل، المشكلة فين؟'},
+ iq:[
+  {q:'إيه اللي بيحصل من أول ما تكتب اسم موقع لحد ما الصفحة تظهر؟',a:'DNS resolution للاسم، بعدين TCP handshake، بعدين TLS لو HTTPS، بعدين طلب HTTP والسيرفر يرد، والمتصفح يرسم الصفحة. أي بطء أو فشل بيبقى في واحدة من الخطوات دي.'},
+  {q:'يعني إيه /24 في عنوان زي 192.168.1.0/24؟',a:'أول 24 بت محجوزة للشبكة وفاضل 8 بت للأجهزة، يعني 254 عنوان قابل للاستخدام بعد استبعاد عنوان الشبكة والبث.'}]},
+
+{id:'d0-3',t:'خدمات AWS للمبتدئين',dur:'حوالي ساعة',why:'تعرف شكل السحابة الحقيقي: سيرفرات وتخزين وصلاحيات. مش محتاج حساب عشان تتفرج.',vids:[3],
+ qs:[
+  {q:'IAM بيدير إيه؟',opts:['المستخدمين والصلاحيات ومين يقدر يعمل إيه','المساحة التخزينية والنسخ الاحتياطي','الشبكة والـrouting بين المناطق'],ok:0,why:'IAM هو باب الصلاحيات: مستخدمين وأدوار وسياسات. أغلب حوادث السحابة سببها صلاحيات واسعة زيادة.'},
+  {q:'EC2 إيه بالظبط؟',opts:['سيرفر افتراضي بتأجره بالساعة أو بالثانية','خدمة تخزين ملفات','قاعدة بيانات مُدارة'],ok:0,why:'EC2 جهاز افتراضي تختار له المعالج والذاكرة ونظام التشغيل، وانت مسؤول عن اللي جواه.'},
+  {q:'S3 بيخزّن إيه؟',opts:['ملفات (objects) جوه buckets','جداول علائقية','حاويات Docker'],ok:0,why:'S3 تخزين أوبجكتس: أي ملف بمفتاح، بيتوسّع تلقائي وبيدفع على اللي مخزّنه واللي بتقراه.'}],
+ task:{t:'اعمل جدول خدمات من غير حساب',steps:['افتح صفحة خدمات AWS من غير ما تسجل','اختار 5 خدمات: EC2 وS3 وRDS وIAM وVPC','اكتب لكل واحدة وظيفة في سطر واحد بلغتك','حدّد: أنهي واحدة للنسخ الاحتياطي، وأنهي واحدة لحساب سيرفر، وأنهي واحدة للصلاحيات'],verify:'—',submit:'الجدول الخمسة سطور'},
+ iq:[
+  {q:'إيه الفرق بين EC2 وLambda؟',a:'EC2 سيرفر شغال طول الوقت وانت مسؤول عن تحديثه ومراقبته. Lambda بتشتغل على حدث وبتقف لوحدها، وبتدفع على وقت التنفيذ بس.'},
+  {q:'إزاي تحمي مفتاح وصول AWS؟',a:'ميتحطش في الكود ولا في الريبو. يتخزن في secrets manager أو environment variables أو IAM role، ويتعمل له تدوير، وأقل صلاحية ممكنة.'}]},
+
+{id:'d0-4',t:'لينكس من الصفر',dur:'حوالي 5 ساعات · على 3 جلسات',why:'أطول جزء وأهم استثمار. متتفرجش بس: افتح تيرمنال وطبّق كل أمر أول ما تشوفه.',vids:[4],
+ qs:[
+  {q:'أنهي أمر بيوريك صلاحيات الملفات؟',opts:['ls -l','ps -ef','df -h'],ok:0,why:'ls -l بيعرض rwx للمالك والجروب والباقي. df -h بيخص المساحة وps -ef بيخص العمليات.'},
+  {q:'إيه الفرق بين chmod 644 وchmod 755؟',opts:['644: المالك يقرا ويكتب، والباقي يقرا. 755: المالك ينفّذ كمان، والباقي يقرا وينفّذ','مفيش فرق، الاتنين نفس الصلاحية','755 للقراءة بس و644 للتنفيذ بس'],ok:0,why:'الأرقام rwx = 4+2+1. 6 = rw و7 = rwx و5 = r-x. التنفيذ مهم للسكربتات والمجلدات.'},
+  {q:'sudo بيعمل إيه؟',opts:['بينفّذ الأمر بصلاحيات root','بيحذف الملف نهائيًا','بيعرض قائمة العمليات الشغالة'],ok:0,why:'sudo بيرفع الصلاحية للأمر ده بس. الاستخدام الزيادة ليه خطر، وخصوصًا مع أوامر بتحذف.'}],
+ task:{t:'نفّذ 10 أوامر بنفسك',steps:['افتح تيرمنال لينكس (WSL أو VM أو أي سيرفر تجريبي)','نفّذ: pwd, ls -la, mkdir, cd, touch, cp, mv, rm, cat, grep','غيّر صلاحية ملف لـ600 واعرضها بـ ls -l','اعمل مستخدم جديد وضيفه على group وشوفه بـ id'],verify:'ls -l',submit:'صورة للأوامر ومخرجاتها'},
+ iq:[
+  {q:'إيه الفرق بين process وthread؟',a:'العملية برنامج شغال وله ذاكرة وعنوان مستقل. الخيوط جواها وبتشارك نفس الذاكرة، فالتواصل أسرع بس الخطر أكبر.'},
+  {q:'إزاي تعرف أنهي عملية واكلة الـCPU؟',a:'top أو htop للعرض الحقيقي، أو ps aux --sort=-%cpu | head لأول العمليات استهلاكًا.'},
+  {q:'ليه /etc و/home و/var منفصلين؟',a:'كل واحد ليه دور: /etc إعدادات، /home بيانات المستخدمين، /var بيانات متغيرة زي اللوجز وقواعد البيانات. الفصل بيسهّل النسخ الاحتياطي والصلاحيات.'}]},
+
+{id:'d0-5',t:'Git وGitHub',dur:'حوالي ساعتين',why:'ده اللي هتسلّم بيه كل مشروع في المسار. من غير Git مفيش تاريخ ولا مراجعة ولا تعاون.',vids:[5,6],
+ qs:[
+  {q:'commit بيعمل إيه؟',opts:['بيسجّل نسخة من التغييرات في تاريخ الريبو','بيرفع الملفات على السيرفر','بيمسح الفرع الحالي'],ok:0,why:'الكوميت لقطة محلية بتاريخ ورسالة. الرفع للسيرفر حاجة تانية اسمها push.'},
+  {q:'إيه الفرق بين git fetch وgit pull؟',opts:['fetch بيجيب التغييرات من غير دمج، وpull بيجيب ويدمج','pull بيجيب من غير دمج وfetch بيدمج','الاتنين نفس الأمر بالظبط'],ok:0,why:'fetch بيحدّث مراجعك بس، فتقرر انت الدمج. pull = fetch + merge أو rebase.'},
+  {q:'الفرع (branch) بيفيد بإيه؟',opts:['تشتغل على تغيير جديد من غير ما تلمس الفرع الرئيسي','بيحذف الملفات القديمة','بيرفع المشروع على GitHub أوتوماتيك'],ok:0,why:'الفرع بيخليك تجرّب وتغلط بأمان، وبعد ما تخلص بتعمل merge أو PR.'}],
+ task:{t:'اعمل ريبو كامل من الصفر',steps:['git init في مجلد جديد','اعمل README.md واعمل git add و git commit','اعمل فرع جديد: git checkout -b feature وعدّل فيه واعمل commit','ارجع للفرع الرئيسي واعمل merge','ارفع على GitHub واعمل push'],verify:'git log --oneline',submit:'لينك الريبو على GitHub'},
+ iq:[
+  {q:'إيه الفرق بين merge وrebase؟',a:'merge بيعمل كوميت دمج وبيحفظ شكل التاريخ زي ما هو. rebase بيعيد تطبيق الكوميتس فوق الفرع التاني فالتاريخ يبقى خط واحد، بس بيغيّر الـhash ومينفعش تعمله على فرع مشترك.'},
+  {q:'ليه بنعمل Pull Request مش merge مباشر؟',a:'الـPR بيدي فرصة للمراجعة والاختبار الآلي والتعليقات قبل ما الكود يدخل الفرع الرئيسي، وبيسجّل سبب التغيير للأبد.'}]},
+
+{id:'d0-6',t:'YAML',dur:'حوالي 90 دقيقة',why:'قبل Kubernetes وAnsible وملفات الـCI، لازم تقرا وتكتب YAML من غير ما تغلط في المسافات.',vids:[7],
+ qs:[
+  {q:'إيه اللي بيحدد الهيكل في YAML؟',opts:['المسافات (غالبًا مسافتين) لكل مستوى، والتاب ممنوع','حروف كبيرة وصغيرة','أقواس معقوفة زي JSON'],ok:0,why:'YAML حساس للمسافات. تاب واحد ممكن يبوّظ الملف كله، وعشان كده أغلب الأدوات بترفضه.'},
+  {q:'إزاي تكتب ليست في YAML؟',opts:['بشرطة - قبل كل عنصر','بفاصلة منقوطة بين العناصر','بأقواس مربعة بس ومفيش طريقة تانية'],ok:0,why:'- لكل عنصر في سطر لوحده، والأقواس المربعة صيغة flow مسموحة برضه بس أقل استخدامًا.'},
+  {q:'علامة # في YAML معناها إيه؟',opts:['تعليق بيتجاهله المحلل','قيمة نصية لازم تتقرا','بداية مستند جديد'],ok:0,why:'# بيبدأ تعليق لحد آخر السطر، وده من أسباب انتشار YAML في ملفات الإعداد.'}],
+ task:{t:'اكتب ملف values.yaml',steps:['اعمل ملف فيه: اسم التطبيق، عدد النسخ، ليست بالمتغيرات، وقسم جوه قسم للإعدادات','حط تعليق على كل قسم','راجع الملف على yamllint.com أو بأمر yamllint لو متثبت'],verify:'yamllint values.yaml',submit:'الملف نفسه'},
+ iq:[
+  {q:'ليه Kubernetes وCI بيعتمدوا على YAML؟',a:'صيغة مقروءة للبني آدم، ليها هيكل واضح، بتتحفظ في Git وتتراجع زي الكود، وبتسمح بتعليقات عكس JSON.'},
+  {q:'إيه الفرق بين YAML وJSON؟',a:'YAML أقل حروف وأسمح بالتعليقات، وJSON أصرم وأسرع في التحليل وأشهر في الـAPIs. YAML بيقدر يمثّل أي JSON تقريبًا.'}]},
+
+{id:'d0-7',t:'دوكر',dur:'حوالي ساعتين',why:'الحاويات هي أساس كل اللي جاي. لما تفهم image وcontainer وvolume، Kubernetes يبقى أسهل بكتير.',vids:[8],
+ qs:[
+  {q:'إيه الفرق بين image وcontainer؟',opts:['الصورة قالب ثابت، والحاوية نسخة شغالة منها','الحاوية قالب ثابت والصورة نسخة شغالة','الاتنين نفس الحاجة'],ok:0,why:'الصورة ملف مقروء بس. لما تشغّلها بتبقى حاوية ليها عملية وذاكرة وشبكة.'},
+  {q:'Dockerfile بيعمل إيه؟',opts:['بيوصف خطوات بناء الصورة','بيشغّل الحاويات على السيرفر','بيدير شبكة الحاويات'],ok:0,why:'Dockerfile وصفة: FROM وCOPY وRUN وCMD. أمر docker build بينفذها ويطلع صورة.'},
+  {q:'الـvolume ليه؟',opts:['عشان البيانات تفضل موجودة بعد ما الحاوية تتشال','عشان الحاوية تشتغل أسرع','عشان تظبط الصلاحيات بس'],ok:0,why:'نظام ملفات الحاوية مؤقت. الـvolume بيربط مجلد من المضيف أو مساحة مُدارة فتفضل البيانات.'}],
+ task:{t:'ابنِ وشغّل حاوية ببيانات باقية',steps:['اعمل Dockerfile بسيط لتطبيق أو nginx','اعمل docker build وشغّل الحاوية على بورت وافتحه في المتصفح','اعمل volume واربطه بمجلد جوه الحاوية','اعمل restart للحاوية وتأكد إن البيانات فضلت'],verify:'docker ps',submit:'الـDockerfile وأمر التشغيل'},
+ iq:[
+  {q:'إيه الفرق بين VM والحاوية؟',a:'الـVM فيها نظام تشغيل كامل وkernel خاص، فتقيلة وبطيئة في الإقلاع. الحاوية بتشارك kernel المضيف فبتخف وتسرع، بس العزل أقل.'},
+  {q:'ليه بنستخدم multi-stage build؟',a:'عشان نسيب أدوات البناء والكاش بره الصورة النهائية. الحجم بيقل، وسطح الهجوم بيقل، والـdeploy بيبقى أسرع.'}]},
+
+{id:'d0-8',t:'كوبرنيتس',dur:'حوالي ساعتين ونص',why:'تشغيل الحاويات على نطاق حقيقي: نسخ، تحديث تدريجي، وشبكة داخلية. ده قلب شغل الـDevOps.',vids:[9],
+ qs:[
+  {q:'Pod إيه؟',opts:['أصغر وحدة تشغيل وبتضم حاوية أو أكتر','سيرفر كامل بنظام تشغيل','ملف إعداد بس ومش بيشغّل حاجة'],ok:0,why:'الـPod هو اللي بيتشغّل فعليًا، وجواه الحاويات المشتركة في الشبكة والمساحة.'},
+  {q:'Deployment بيعمل إيه؟',opts:['بيدير الـpods ويحافظ على عدد النسخ ويعمل تحديث تدريجي','بيخزّن البيانات الدائمة','بيبني صور الحاويات'],ok:0,why:'Deployment بيضمن العدد المطلوب، وبيعمل rolling update وrollback لو الجديد فشل.'},
+  {q:'Service ليه؟',opts:['بيدي اسم وعنوان ثابت للـpods عشان تتوصل بيها','بيبني الصورة من الكود','بيشغّل الاختبارات الآلية'],ok:0,why:'الـpods بتموت وتتولد وعناوينها بتتغير. الـService بيدي نقطة ثابتة وبيوزّع الترافيك.'}],
+ task:{t:'شغّل تطبيق على كلاستر حقيقي',steps:['شغّل كلاستر محلي (minikube أو kind) أو استخدم playground أونلاين','اعمل deployment من صورة nginx بـ3 نسخ','اعمل service من نوع NodePort وافتحه','اعمل kubectl get pods و kubectl describe pod لو فيه مشكلة'],verify:'kubectl get all',submit:'ملفات الـYAML'},
+ iq:[
+  {q:'إيه اللي بيحصل لو pod وقع؟',a:'الـReplicaSet بيلاحظ إن العدد قل وبيعمل pod جديد مكانه، والـService بيوجّه الترافيك للـpods السليمة، والمستخدم غالبًا مش حاسس.'},
+  {q:'إيه الفرق بين ConfigMap وSecret؟',a:'الاتنين تخزين إعدادات منفصل عن الصورة، بس الـSecret مخصص لبيانات حساسة وبيتحكم في الوصول ليه بـRBAC. مهم: base64 مش تشفير.'}]},
+
+{id:'d0-9',t:'تيرافورم',dur:'حوالي ساعتين',why:'آخر يوم في المرحلة صفر: تتعرف على البنية التحتية ككود، وده اللي بيفرّق بين مهندس بيضغط وواحد بيبني.',vids:[10],
+ qs:[
+  {q:'terraform plan بيعمل إيه؟',opts:['بيعرض اللي هيتغير قبل ما ينفذ','بينفّذ التغييرات على طول','بيمسح ملف الحالة'],ok:0,why:'plan مقارنة بين الكود والحالة والموارد الحقيقية. دي أهم خطوة للمراجعة قبل أي تطبيق.'},
+  {q:'ملف الحالة (state) ليه؟',opts:['بيربط الكود بالموارد الحقيقية عشان يعرف يعدّل إيه','بيخزّن كلمات السر للاستخدام','ملف لوج للأخطاء'],ok:0,why:'الحالة هي الذاكرة اللي بتخلي تيرافورم يعرف إن المورد ده موجود ومين عمله، وبيتحفظ في مكان مشترك ومحمي.'},
+  {q:'بعد ما تراجع plan، إيه الخطوة اللي بتنفّذ؟',opts:['terraform apply','terraform init','terraform fmt'],ok:0,why:'init بيجهّز الـproviders، وfmt بينسّق الملفات، وapply هو اللي بينفّذ.'}],
+ task:{t:'اعمل أول بنية تحتية بكود',steps:['ثبّت terraform واعمل ملف main.tf فيه provider وresource بسيط','اعمل terraform init وبعدها plan واقرا الفرق','اعمل apply (أو استخدم local provider لو مش عايز تفتح حساب)','اعمل destroy ونضّف'],verify:'terraform plan',submit:'ملف main.tf ومخرجات plan'},
+ iq:[
+  {q:'إيه فايدة Infrastructure as Code؟',a:'البيئة بتبقى قابلة للتكرار والمراجعة والرجوع، ومفيش إعدادات يدوية مش موثقة، والفرق بين staging وproduction بيبقى واضح.'},
+  {q:'إيه الفرق بين تيرافورم وAnsible؟',a:'تيرافورم بيوصف الحالة النهائية للبنية التحتية (إنشاء وتعديل الموارد). Ansible بيدير التكوين جوه الأجهزة الموجودة (تثبيت وملفات وخدمات).'}]}
+]};
+
+/* ==========================================================================
    مسار Cloud/DevOps — app
    (data above is untouched curriculum data)
    ========================================================================== */
-let S={v:{},s:{},q:{},t:{},p:{},mock:{},e:{}};let storeOK=true;
+let S={v:{},s:{},q:{},t:{},p:{},mock:{},e:{},d0:{},d0skip:false};let storeOK=true;
 try{const r=localStorage.getItem(KEY);if(r)S=Object.assign(S,JSON.parse(r))}catch(e){storeOK=false}
+S.d0=S.d0||{};
 function save(){S.ts=Date.now();try{egScan()}catch(e){}try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){storeOK=false;const n=document.getElementById('warnstore');if(n)n.hidden=false}}
 const $=(t,a,...k)=>{const e=document.createElement(t);for(const x in a||{}){if(x==='class')e.className=a[x];else if(x==='html')e.innerHTML=a[x];else if(x.startsWith('on'))e.addEventListener(x.slice(2),a[x]);else if(a[x]!=null&&a[x]!==false)e.setAttribute(x,a[x]===true?'':a[x])}for(const c of k.flat())if(c!=null)e.append(c.nodeType?c:document.createTextNode(c));return e};
 function lk(s){const out=[];String(s).split(/(https?:\/\/[^\s)]+)/).forEach((p,i)=>{if(i%2)out.push($('a',{href:p,target:'_blank',rel:'noopener'},p));else if(p)out.push(p)});return out}
@@ -694,9 +889,19 @@ function isDone(it){
  if(it.type==='setup'){const s=S.s[it.id]||{};return it.items.every((_,i)=>s[i])}
  if(it.type==='week')return vidsDone(it)&&qDone(it)&&tDone(it)&&pDone(it);
  const e=S.e[it.id]||{};return !!e.passed&&(!it.project||okText(e.proj))}
+/* ---------- المرحلة صفر: خطة الأساس العربي بأيام ---------- */
+const d0st=id=>S.d0[id]||(S.d0[id]={});
 const arfCount=()=>ARF.videos.filter((_,i)=>vDone(ARF,i)).length;
-const arfAll=()=>arfCount()===ARF.videos.length;
-/* المرحلة صفر: الأساس العربي بيقفل كل المسار لحد ما يخلص (تعليم المستخدم) */
+const d0vidDone=(day,vi)=>vDone(ARF,day.vids[vi]);
+const d0qDone=day=>{const st=d0st(day.id).q||{};return day.qs.every((_,i)=>!!st[i])};
+const d0tDone=day=>!!d0st(day.id).t;
+const d0dayDone=day=>day.vids.every((_,vi)=>d0vidDone(day,vi))&&d0qDone(day)&&d0tDone(day);
+const d0done=()=>D0.days.filter(d0dayDone).length;
+const d0next=()=>D0.days.filter(d=>!d0dayDone(d))[0]||null;
+/* المرحلة صفر بقت بوابة المسار كله لحد ما تخلص أو يتخطاها بنفسه */
+const arfAll=()=>!!S.d0skip||D0.days.every(d0dayDone);
+/* ترحيل: اللي خلّص القائمة العربية القديمة كاملة ميتقفلش عليه المسار تاني */
+try{if(!S.d0mig){S.d0mig=1;if(!Object.keys(S.d0).length&&ARF.videos.every((_,i)=>vDone(ARF,i)))S.d0skip=true}}catch(e){}
 function unlocked(i){if(!arfAll())return false;return i===0||(isDone(ITEMS[i-1])&&unlocked(i-1))}
 function detail(it){
  if(it.type==='setup'){const s=S.s[it.id]||{};return Object.values(s).filter(Boolean).length+'/'+it.items.length+' أدوات'}
@@ -749,22 +954,26 @@ async function copyText(t){try{await navigator.clipboard.writeText(t);return tru
 function cmdBlock(text,cls){const t=String(text);const btn=$('button',{class:'copy',type:'button',onclick:async()=>{const ok=await copyText(t);btn.textContent=ok?'اتنسخ':'علّق على النص';btn.classList.toggle('is-ok',ok);setTimeout(()=>{btn.textContent='نسخ';btn.classList.remove('is-ok')},1800)}},'نسخ');return $('div',{class:'cmdwrap'},$('pre',{class:'cmd'+(cls?' '+cls:''),dir:'ltr'},t),btn)}
 
 /* ---------- shell + shared bits ---------- */
-function ringBox(pct,done){
+function ringBox(pct,done,unit){
  const R=54,C=2*Math.PI*R,off=C*(1-Math.min(100,Math.max(0,pct))/100);
+ const u=unit||'مرحلة';
  const box=$('div',{class:'ring',html:'<svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><defs><linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8FE6CD"/><stop offset="1" stop-color="#17A186"/></linearGradient></defs><circle class="ring__track" cx="60" cy="60" r="54" fill="none" stroke-width="9"/><circle class="ring__val" cx="60" cy="60" r="54" fill="none" stroke-width="9" stroke-dasharray="'+C.toFixed(1)+'" stroke-dashoffset="'+off.toFixed(1)+'"/></svg>'});
- box.append($('div',{class:'ring__c'},$('b',{},pct+'%'),$('span',{},done+' من '+ITEMS.length+' مرحلة')));
+ box.append($('div',{class:'ring__c'},$('b',{},pct+'%'),$('span',{},done+' من '+(u==='أيام'?D0.days.length:ITEMS.length)+' '+u)));
  box.setAttribute('role','img');box.setAttribute('aria-label','التقدم الكلي: '+pct+' بالمئة');
  return box}
 function topbar(h){
  const done=ITEMS.filter(isDone).length,pct=Math.round(done/ITEMS.length*100);
+ const gated=!arfAll(),dn=d0done(),tot=D0.days.length;
+ const label=gated?(dn+'/'+tot):(pct+'%');
+ const w=gated?Math.round(dn/tot*100):pct;
  const isHome=!h;
  return $('div',{class:'appbar'},$('div',{class:'appbar__in'},
   $('a',{class:'brand',href:'#','aria-label':'مسار — الصفحة الرئيسية'},
     $('span',{class:'brand__mark'},ic('mark')),
     $('span',{class:'brand__txt'},$('b',{},'مسار'),$('small',{},'Cloud / DevOps'))),
-  $('div',{class:'appbar__prog'},
-    $('span',{class:'appbar__pct'},pct+'%'),
-    $('span',{class:'appbar__bar','aria-hidden':'true'},$('i',{style:'width:'+pct+'%'}))),
+  $('div',{class:'appbar__prog','role':'img','aria-label':gated?'تقدم المرحلة صفر: '+dn+' من '+tot+' أيام':'التقدم الكلي: '+pct+' بالمئة'},
+    gated?$('span',{class:'appbar__pill'},'المرحلة صفر · ',bdi(dn+'/'+tot))
+     :[$('span',{class:'appbar__pct'},label),$('span',{class:'appbar__bar','aria-hidden':'true'},$('i',{style:'width:'+w+'%'}))]),
   isHome?null:$('button',{class:'iconbtn',onclick:()=>go(''),'aria-label':'رجوع للتقدم',title:'رجوع للتقدم'},ic('left'))))}
 function crumb(label){return $('nav',{class:'crumb','aria-label':'مسار التنقل'},$('a',{href:'#'},ic('right','i--sm'),'التقدم'),$('span',{'aria-hidden':'true'},'/'),$('span',{},label))}
 function pageHead(o){
@@ -779,48 +988,58 @@ function chip(txt,mod,iconName){return $('span',{class:'chip'+(mod?' chip--'+mod
 
 /* ---------- home ---------- */
 function hero(done,pct,firstOpen){
- const cta=!arfAll()
-  ? $('button',{class:'btn btn--light',onclick:()=>go(ARF.id)},ic('play2'),'ابدأ من المرحلة صفر')
+ const gated=!arfAll(),tot=D0.days.length,dn=d0done();
+ const cta=gated
+  ? $('button',{class:'btn btn--light',onclick:()=>goDay((d0next()||D0.days[0]).id)},ic('play2'),'ابدأ جلسة النهاردة')
   : firstOpen>=0
   ? $('button',{class:'btn btn--light',onclick:()=>go(ITEMS[firstOpen].id)},ic('play2'),'كمّل من حيث وقفت')
   : $('button',{class:'btn btn--light',onclick:()=>go(ITEMS[0].id)},ic('route'),'راجع المسار من الأول');
+ const chips=$('div',{class:'hero__chips'},
+  chip(gated?tot+' أيام · حوالي 40 ساعة في المرحلة صفر':'جلسة يومية حوالي 20 دقيقة','deep','clock'),
+  chip(gated?'المرحلة صفر الأول':'القفل بالتسلسل','deep','lock'),
+  chip('موبايل وتابلت ولابتوب','deep','device'));
+ const mini=gated
+  ? [$('span',{class:'bar','aria-hidden':'true'},$('i',{style:'width:'+Math.round(dn/tot*100)+'%'})),$('b',{},dn+'/'+tot+' · المرحلة صفر')]
+  : [$('span',{class:'bar','aria-hidden':'true'},$('i',{style:'width:'+pct+'%'})),$('b',{},pct+'% · '+done+'/'+ITEMS.length)];
  return $('section',{class:'hero'},
   $('div',{class:'hero__main'},
    $('p',{class:'eyebrow eyebrow--deep'},'مسار 6 شهور · '+ITEMS.length+' مرحلة'),
    $('h1',{class:'hero__title'},$('bdi',{},'Cloud / DevOps'),' ',$('span',{class:'plus'},'+'),' ',$('bdi',{},'AI infra')),
    $('p',{class:'hero__sub'},'من أساسيات لينكس والشبكات لحد Kubernetes والـAI infra: فيديو، أسئلة، مهمة عملية، ومشروع بيتسلّم كل أسبوع.'),
-   $('div',{class:'hero__chips'},
-    chip('جلسة يومية ~20 دقيقة','deep','clock'),
-    chip(arfAll()?'القفل بالتسلسل':'المرحلة صفر الأول','deep','lock'),
-    chip('موبايل وتابلت ولابتوب','deep','device')),
+   chips,
    $('div',{class:'hero__cta'},cta,$('button',{class:'btn btn--ghost-light',onclick:()=>go('coverage')},'خريطة تغطية السوق')),
-   $('div',{class:'hero__mini'},$('span',{class:'bar','aria-hidden':'true'},$('i',{style:'width:'+pct+'%'})),$('b',{},pct+'% · '+done+'/'+ITEMS.length))),
-  $('div',{class:'hero__ring'},ringBox(pct,done)))}
-
+   $('div',{class:'hero__mini'},...mini)),
+  $('div',{class:'hero__ring'},ringBox(gated?Math.round(dn/tot*100):pct,gated?dn:done,gated?'أيام':'مرحلة')))}
 function sessionCard(){
+ const tot=D0.days.length,dn=d0done();
  if(!arfAll()){
-  const d=arfCount(),n=ARF.videos.length;
+  const nd=d0next();
   return $('section',{class:'card session a-session'},
    $('div',{class:'session__top'},$('p',{class:'eyebrow',style:'margin:0'},'جلسة النهاردة'),chip('المرحلة صفر','soft','lock')),
-   $('h2',{},'الأساس العربي'),
-   $('p',{class:'mut',style:'margin:2px 0 0'},'المسار كله مستني المرحلة دي. فيديو ورا فيديو، واللي تعرفه بيتعدّى بضغطة واحدة.'),
-   $('div',{class:'week-stat',style:'margin:14px 0 6px'},$('b',{},d+'/'+n),$('span',{},'فيديو من الأساس العربي')),
-   $('div',{class:'bar','aria-hidden':'true'},$('i',{style:'width:'+Math.round(d/n*100)+'%'})),
+   $('h2',{},nd?'اليوم '+(dn+1)+' من '+tot+': '+nd.t:'المرحلة صفر خلصت'),
+   $('p',{class:'mut',style:'margin:2px 0 0',dir:'auto'},nd?nd.why:'المسار كله اتفتح. ابدأ من أول مرحلة.'),
+   nd?$('div',{class:'steps-meta'},
+     chip(nd.vids.length+' فيديو','soft','play2'),
+     chip(nd.qs.length+' أسئلة','soft',null),
+     chip('مهمة عملية','soft',null),
+     chip(nd.dur,'soft','clock')):null,
+   $('div',{class:'week-stat',style:'margin:14px 0 6px'},$('b',{},dn+'/'+tot),$('span',{},'أيام المرحلة صفر خلصت')),
+   $('div',{class:'bar','aria-hidden':'true'},$('i',{style:'width:'+Math.round(dn/tot*100)+'%'})),
    $('div',{class:'card__foot'},
-    $('button',{class:'btn',onclick:()=>go(ARF.id)},ic('play2'),d?'كمّل المرحلة صفر':'ابدأ المرحلة صفر'),
-    $('span',{class:'hint'},'عارف الفيديو؟ "عارف ده" وخلاص')))}
+    nd?$('button',{class:'btn',onclick:()=>goDay(nd.id)},ic('play2'),'ابدأ جلسة النهاردة'):null,
+    $('span',{class:'hint'},nd?'عارف الفيديو؟ عدّيه بـ«عارف ده»':'—')))}
  const s=egSlots(),E=S.eg||{};
  if(!s)return $('section',{class:'card a-session'},
    $('div',{class:'card__head'},$('h2',{},'خلّصت كل المراحل المتاحة'),chip('تمام','soft','check')),
    $('p',{class:'mut'},'مفيش حاجة مفتوحة دلوقتي. تقدر تراجع أي أسبوع من الخريطة، أو تبدأ الكابستون.'));
  const first=s.sl.find(x=>x.avail&&!(((E.today||{})[x.k]||0)>0))||s.sl.find(x=>x.avail);
  const rows=s.sl.map((x,i)=>{
-  const dn=((E.today||{})[x.k]||0)>0;
-  const cls=dn?'is-done':x.avail?'is-now':'is-locked';
+  const dn2=((E.today||{})[x.k]||0)>0;
+  const cls=dn2?'is-done':x.avail?'is-now':'is-locked';
   return $('li',{class:'step '+cls},
-   $('span',{class:'step__dot'},dn?ic('check'):(x.avail?String(i+1):ic('lock'))),
+   $('span',{class:'step__dot'},dn2?ic('check'):(x.avail?String(i+1):ic('lock'))),
    $('span',{},$('span',{class:'step__label',dir:'auto'},x.label),
-    $('span',{class:'step__state'},dn?'خلص':x.avail?'دلوقتي':'بعد كده')))});
+    $('span',{class:'step__state'},dn2?'خلص':x.avail?'دلوقتي':'بعد كده')))});
  return $('section',{class:'card session a-session'},
   $('div',{class:'session__top'},$('p',{class:'eyebrow',style:'margin:0'},'جلسة النهاردة'),s.it.type==='week'?$('span',{class:'chip chip--soft'},'أسبوع ',bdi(s.it.id)):chip(s.it.title,'soft')),
   $('h2',{},s.it.type==='week'?'اللي عليك في الأسبوع ده':'مرحلة الامتحان'),
@@ -830,10 +1049,9 @@ function sessionCard(){
   $('div',{class:'card__foot'},
    first?$('button',{class:'btn',onclick:()=>goTo(s.it.id,first.st)},ic('play2'),s.complete?'كمّل':'ابدأ الجلسة'):null,
    $('span',{class:'hint'},'+15 نقطة لو خلّصت الأربع خطوات')))}
-
 function progressCard(){
  const E=S.eg||{},pts=(E.pts||0)+(E.bonus||0),L=lvlOf(pts),a=lvlStart(L),b=lvlStart(L+1),pc=Math.max(0,Math.min(100,Math.round((pts-a)/(b-a)*100)));
- const done=ITEMS.filter(isDone).length,today=ymd();
+ const done=ITEMS.filter(isDone).length,today=ymd(),tot=D0.days.length,dn=d0done(),sk=!!S.d0skip;
  const R=26,C=2*Math.PI*R,off=C*(1-pc/100);
  const ring=$('div',{class:'pcard__ring',role:'img','aria-label':'تقدم المستوى '+pc+' بالمئة',html:'<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26" fill="none" stroke="#DCEAE5" stroke-width="6"/><circle cx="32" cy="32" r="26" fill="none" stroke="#0B6B5A" stroke-width="6" stroke-linecap="round" stroke-dasharray="'+C.toFixed(1)+'" stroke-dashoffset="'+off.toFixed(1)+'"/></svg>'});
  ring.append($('b',{},pc+'%'));
@@ -841,24 +1059,23 @@ function progressCard(){
  if(E.day&&E.day!==today){const gap=dBetween(E.day,today)-1;note=gap<=0?'كمّل النهاردة عشان السلسلة تكمل.':gap<=E.frz?'فاتك '+gap+' يوم، وهنستهلك '+gap+' من أيام الراحة لو كمّلت النهاردة.':'فاتك كام يوم. لو كمّلت النهاردة السلسلة هتكمل من نصها مش من الصفر.'}
  else if(E.day===today)note='النهاردة اتحسبت. كمّل براحتك.';else note='اخلّص أي وحدة النهاردة عشان تبدأ السلسلة.';
  return $('section',{class:'card a-stats'},
-  $('div',{class:'card__head'},$('h2',{},'التقدم'),chip((E.streak||0)+' يوم','gold','flame')),
+  $('div',{class:'card__head'},$('h2',{},'التقدم'),(E.streak||0)>0?chip((E.streak||0)+' يوم','gold','flame'):chip('لسه ما بدأتش','soft',null)),
   $('div',{class:'pcard'},
    $('div',{class:'pcard__row'},ring,
     $('div',{class:'pcard__txt'},$('b',{},'المستوى '+L),$('span',{},pts+' نقطة · باقي '+(b-pts)+' للمستوى '+(L+1)))),
    $('div',{class:'bar bar--gold','aria-hidden':'true'},$('i',{style:'width:'+pc+'%'})),
    $('div',{class:'pcard__grid'},
-    $('div',{class:'mini mini--gold'},$('span',{class:'mini__k'},'السلسلة'),$('span',{class:'mini__v'},(E.streak||0)+' يوم')),
+    $('div',{class:'mini'+(E.streak?' mini--gold':'')},$('span',{class:'mini__k'},'السلسلة'),$('span',{class:'mini__v'},(E.streak||0)+' يوم')),
     $('div',{class:'mini'},$('span',{class:'mini__k'},'أطول سلسلة'),$('span',{class:'mini__v'},(E.best||0)+' يوم')),
-    $('div',{class:'mini'},$('span',{class:'mini__k'},'أيام راحة'),$('span',{class:'mini__v'},String(E.frz==null?2:E.frz))),
+    $('div',{class:'mini'},$('span',{class:'mini__k'},'المرحلة صفر'),$('span',{class:'mini__v'},sk?'متخطّاة':dn+'/'+tot+' أيام')),
     $('div',{class:'mini'},$('span',{class:'mini__k'},'مراحل مكتملة'),$('span',{class:'mini__v'},done+'/'+ITEMS.length))),
    $('p',{class:'hint',dir:'auto',style:'margin:0'},note),
-   $('details',{style:'margin-top:2px'},$('summary',{},'إزاي النقط بتتحسب؟'),
-    $('div',{class:'body mut',dir:'auto'},'فيديو 10، سؤال 4، مهمة 5، مشروع 30، مقابلة الأسبوع 20، امتحان الشهر 50. دي نقط تقدم بس.'))))}
-
+   $('details',{class:'explain'},$('summary',{},'إزاي النقط بتتحسب؟'),
+    $('div',{class:'body mut',dir:'auto'},'فيديو 10، سؤال 4، مهمة 5، مشروع 30، مقابلة الأسبوع 20، امتحان الشهر 50. في المرحلة صفر: فيديو 5، سؤال 4، مهمة 5. دي نقط تقدم بس، والسلسلة بتتحسب على جلسات الأسابيع.'))))}
 function weekRow(it,i,nowIdx){
  const un=unlocked(i),dn=isDone(it),exam=it.type==='exam',isNow=(i===nowIdx);
  const badge=exam?'امتحان':(it.type==='week'?it.id:'البداية');
- const meta=un?detail(it):(!arfAll()?'مقفول: خلّص المرحلة صفر (الأساس العربي)':'مقفول لحد ما اللي قبله يخلص');
+ const meta=un?detail(it):'مقفول';
  const cls='wk'+(dn?' is-done':'')+(isNow?' is-now':'')+(un?'':' wk--locked')+(exam?' is-exam':'');
  const main=$('span',{class:'wk__main'},$('span',{class:'wk__t',dir:'auto'},it.title),$('span',{class:'wk__m',dir:'auto'},meta));
  if(isNow){
@@ -870,7 +1087,6 @@ function weekRow(it,i,nowIdx){
   'aria-label':(exam?'امتحان: ':'أسبوع '+badge+': ')+it.title+(un?'':' — مقفول')},
   $('span',{class:'wk__badge',dir:'ltr'},badge),main,
   $('span',{class:'wk__state'},dn?ic('check'):un?ic('chev'):ic('lock')))}
-
 function roadmapCard(){
  const done=ITEMS.filter(isDone).length;
  const nowIdx=ITEMS.findIndex((x,i)=>!isDone(x)&&unlocked(i));
@@ -889,12 +1105,14 @@ function roadmapCard(){
  groups.forEach((g,gi)=>{
   const gd=g.items.filter(x=>isDone(x.it)).length,gp=Math.round(gd/g.items.length*100);
   const open=gate?gi===0:g.name===nowMonth;
-  wrap.append($('details',{class:'mgroup',open:open?'':null},
+  const body=$('div',{class:'mgroup__body'});
+  if(gate)body.append($('p',{class:'mgroup__why',dir:'auto'},'كل الأسابيع هنا مقفولة لحد ما تخلّص المرحلة صفر.'));
+  body.append($('div',{class:'roadmap'},...g.items.map(x=>weekRow(x.it,x.i,nowIdx))));
+  wrap.append($('details',{class:'mgroup'+(gate?' is-gated':''),open:open?'':null},
    $('summary',{},$('span',{dir:'auto',style:'flex:1;min-width:0'},g.name),$('span',{class:'mgroup__n'},gd+'/'+g.items.length),
     $('span',{class:'mgroup__bar','aria-hidden':'true'},$('i',{style:'width:'+gp+'%'}))),
-   $('div',{class:'mgroup__body'},$('div',{class:'roadmap'},...g.items.map(x=>weekRow(x.it,x.i,nowIdx))))))});
+   body))});
  return wrap}
-
 function afterCard(){
  return $('section',{class:'card a-after'},
   $('div',{class:'card__head'},$('h2',{},'بعد المسار')),
@@ -909,31 +1127,31 @@ function afterCard(){
     $('span',{class:'alink__b'},$('b',{},'الأساس العربي'),$('span',{},'المرحلة صفر · قائمة DolfinED')))))}
 
 function phaseZero(){
- const d=arfCount(),n=ARF.videos.length,fin=d===n,pct=Math.round(d/n*100);
- return $('div',{class:'phase0'+(fin?' is-done':'')},
+ const dn=d0done(),tot=D0.days.length,fin=arfAll(),sk=!!S.d0skip,pct=Math.round(dn/tot*100),nd=d0next();
+ return $('div',{class:'phase0'+(fin?' is-done':''),id:'phase-zero'},
   $('div',{class:'phase0__top'},
    $('span',{class:'phase0__n','aria-hidden':'true'},'0'),
    $('div',{class:'phase0__txt'},
     $('p',{class:'eyebrow',style:'margin:0 0 2px'},'المرحلة صفر · قبل كل الأسابيع'),
     $('h3',{},'الأساس العربي · DolfinED'),
-    $('p',{class:'phase0__sub',dir:'auto'},fin?'خلصت الأساس العربي، ومسار الأسابيع اتفتح.':['لازم تخلّص الـ',String(n),' فيديو دول قبل أسبوع 1-1. عارف فيديو منهم؟ اضغط "عارف ده" وعدّيه في ثانية.'])),
-   $('span',{class:'phase0__tag'},fin?chip('خلصت','soft','check'):chip('قافل المسار','gold','lock'))),
+    $('p',{class:'phase0__sub',dir:'auto'},fin?(sk?'تخطّيتها، ومسار الأسابيع مفتوح. تقدر ترجّعها في أي وقت.':'خلصت '+tot+' أيام الأساس العربي، ومسار الأسابيع اتفتح.'):'لازم تخلّص '+tot+' أيام قبل أسبوع 1-1: فيديو وأسئلة ومهمة كل يوم. عارف الأساس؟ عدّي اليوم كله بضغطة.')),
+   $('span',{class:'phase0__tag'},fin?chip(sk?'متخطّاة':'خلصت','soft','check'):chip('قافل المسار','gold','lock'))),
   $('div',{class:'phase0__bar'},
    $('div',{class:'bar bar--sm','aria-hidden':'true'},$('i',{style:'width:'+pct+'%'})),
-   $('div',{class:'phase0__meta'},$('b',{},d+' من '+n+' فيديو'),$('span',{},fin?'أسبوع 1-1 مفتوح':'باقي '+(n-d)+' فيديو لفتح أسبوع 1-1'))),
+   $('div',{class:'phase0__meta'},$('b',{},dn+' من '+tot+' أيام'),$('span',{},fin?'أسبوع 1-1 مفتوح':(nd?'باقي '+(tot-dn)+' أيام · دلوقتي: '+nd.t:'')))),
   $('div',{class:'phase0__foot'},
-   $('button',{class:'btn btn--sm',onclick:()=>go(ARF.id)},fin?'راجع المرحلة صفر':'ابدأ المرحلة صفر',ic('left','i--sm')),
-   $('span',{class:'hint'},'لو هتتفرج على الكل: حوالي 40 ساعة. اللي تعرفه بيتعدّى بضغطة.')))}
+   $('button',{class:'btn btn--sm',onclick:()=>nd?goDay(nd.id):go(ARF.id)},fin?'راجع المرحلة صفر':(nd?'كمّل: '+nd.t:'افتح المرحلة صفر'),ic('left','i--sm')),
+   fin?null:$('button',{class:'linkbtn',type:'button',onclick:()=>{S.d0skip=true;save();const y=window.scrollY;render();window.scrollTo(0,y)}},'أنا عارف الأساس ده كله — تخطّى'),
+   $('span',{class:'hint'},fin?'':'حوالي 40 ساعة على '+tot+' أيام، واللي تعرفه بيتعدّى بضغطة.')))}
 
 function arfCard(){
- const d=arfCount(),n=ARF.videos.length,fin=d===n;
+ const d=d0done(),n=D0.days.length,fin=arfAll(),sk=!!S.d0skip;
  return $('section',{class:'card a-phase'},
-  $('div',{class:'card__head'},$('h2',{},'المرحلة صفر'),fin?chip('خلصت','soft','check'):chip('قافل المسار','gold','lock')),
-  $('p',{class:'mut',dir:'auto',style:'margin:0 0 10px;font-size:.84rem'},'الأساس العربي قبل أي أسبوع. عارف اللي فيه؟ عدّيه بضغطة.'),
-  $('div',{class:'week-stat'},$('b',{},d+'/'+n),$('span',{},'فيديو من الأساس العربي')),
+  $('div',{class:'card__head'},$('h2',{},'المرحلة صفر'),fin?chip(sk?'متخطّاة':'خلصت','soft','check'):chip('قافل المسار','gold','lock')),
+  $('p',{class:'mut',dir:'auto',style:'margin:0 0 10px;font-size:.84rem'},'الأساس العربي قبل أي أسبوع، مقسوم على '+n+' أيام: فيديو وأسئلة ومهمة كل يوم. عارف الأساس؟ عدّي اليوم كله.'),
+  $('div',{class:'week-stat'},$('b',{},d+'/'+n),$('span',{},'أيام المرحلة صفر')),
   $('div',{class:'bar bar--sm','aria-hidden':'true'},$('i',{style:'width:'+Math.round(d/n*100)+'%'})),
-  $('div',{class:'card__foot'},$('button',{class:'btn btn--ghost btn--block btn--sm',onclick:()=>go(ARF.id)},fin?'راجع الأساس العربي':'افتح المرحلة صفر')))}
-
+  $('div',{class:'card__foot'},$('button',{class:'btn btn--ghost btn--block btn--sm',onclick:()=>go(ARF.id)},fin?'راجع المرحلة صفر':'افتح المرحلة صفر')))}
 function storeNote(){return $('div',{class:'banner warn',id:'warnstore',hidden:storeOK,dir:'auto'},'المتصفح مانع الحفظ على الجهاز (وضع خاص أو إعدادات). التقدم هيضيع لما تقفل الصفحة.')}
 function footer(){
  return $('footer',{class:'foot'},
@@ -1031,7 +1249,9 @@ function egCounts(){const c={v:0,q:0,t:0,p:0,pts:0};
    const pp=it.projects.filter((_,j)=>okText((S.p[it.id]||{})[j])).length;c.p+=pp;c.pts+=pp*30;
    if(S.mock[it.id]){c.p++;c.pts+=20}
   }else if(it.type==='exam'){const e=S.e[it.id]||{};if(e.passed){c.p++;c.pts+=50}if(e.proj&&okText(e.proj)){c.p++;c.pts+=30}}
- }/* المرحلة صفر: نقط تقدم بس، مش نشاط جلسة أسبوع ومش سلسلة */ARF.videos.forEach((v,j)=>{if(vDone(ARF,j))c.pts+=5});
+ }/* المرحلة صفر: نقط تقدم بس، مش نشاط جلسة أسبوع ومش سلسلة */
+ ARF.videos.forEach((v,j)=>{if(vDone(ARF,j))c.pts+=5});
+ D0.days.forEach(day=>{const st=S.d0[day.id]||{},q=st.q||{};day.qs.forEach((_,i)=>{if(q[i])c.pts+=4});if(st.t)c.pts+=5});
  return c}
 function egSlots(){
  const i=ITEMS.findIndex((x,k)=>unlocked(k)&&!isDone(x));if(i<0)return null;const it=ITEMS[i],E=S.eg,T=E.today||{};const sl=[];
@@ -1179,53 +1399,128 @@ function installBlock(it){return $('div',{class:'callout callout--warn',style:'d
  ...it.inst.map(x=>$('details',{open:it.inst.length<3?'':null},$('summary',{dir:'auto'},x.tool),x.why?$('div',{class:'mut',dir:'auto',style:'margin-bottom:8px'},x.why):null,cmdBlock(x.commands.join('\n')),x.verify?$('div',{class:'mut',style:'margin-top:8px'},'تأكد: ',$('code',{dir:'ltr'},x.verify)):null)))}
 
 function arfDone(){return arfCount()}
-function arfGate(){
- const d=arfCount(),n=ARF.videos.length,fin=d===n,pct=Math.round(d/n*100);
- return $('div',{class:'gate'+(fin?' is-open':'')},
+function goDay(id){d0Focus=id;if(location.hash==='#'+ARF.id){render();setTimeout(()=>{const el=document.getElementById('day-'+id);if(el)scrollToEl(el)},60)}else{go(ARF.id);setTimeout(()=>{const el=document.getElementById('day-'+id);if(el)scrollToEl(el)},260)}}
+let d0Focus=null;
+
+function d0vRow(day,vi){
+ const idx=day.vids[vi],v=ARF.videos[idx],k=vkey(ARF,idx),st=S.v[k]||{},done=vDone(ARF,idx);
+ const set=mode=>{const o=S.v[k]||(S.v[k]={});
+  if(mode===false){o.done=false;delete o.manual;delete o.watched}
+  else{o.done=false;o.manual=mode==='known';o.watched=mode==='watched';if(!o.manual)delete o.manual;if(!o.watched)delete o.watched}
+  save();const y=window.scrollY;render();window.scrollTo(0,y)};
+ return $('div',{class:'d0v'+(done?' is-done':'')},
+  $('a',{class:'d0v__img',href:v.url,target:'_blank',rel:'noopener','aria-label':'افتح على يوتيوب: '+v.title},
+   $('img',{src:'https://i.ytimg.com/vi/'+v.vid+'/mqdefault.jpg',alt:'',loading:'lazy',referrerpolicy:'no-referrer'}),
+   $('span',{class:'d0v__play'},ic('play2'))),
+  $('div',{class:'d0v__b'},
+   $('b',{class:'d0v__t',dir:'auto'},v.title),
+   $('span',{class:'d0v__n',dir:'auto'},v.note),
+   $('div',{class:'d0v__f'},done
+    ? [$('span',{class:'chip chip--soft'},st.watched?'خلصته':'عارف ده'),$('button',{class:'linkbtn',type:'button',onclick:()=>set(false)},'رجّع')]
+    : [$('button',{class:'btn btn--soft btn--sm',type:'button',onclick:()=>set('known'),'aria-label':'عارف ده — علّم الفيديو خلص: '+v.title},'عارف ده'),
+       $('button',{class:'btn btn--ghost btn--sm',type:'button',onclick:()=>set('watched'),'aria-label':'خلصت الفيديو ده: '+v.title},'خلصته')]))) }
+
+function d0Quiz(day){
+ const st=d0st(day.id);st.q=st.q||{};
+ const box=$('div',{class:'d0quiz'});
+ const draw=()=>{
+  const okN=day.qs.filter((_,i)=>st.q[i]).length;
+  const kids=[$('div',{class:'d0sec__head'},ic('target','i--sm'),$('b',{},'أسئلة سريعة'),chip(okN+'/'+day.qs.length,'soft',okN===day.qs.length?'check':null))];
+  day.qs.forEach((q,qi)=>{
+   const bad=st.q['x'+qi],okd=!!st.q[qi];
+   kids.push($('div',{class:'mcq'+(okd?' is-ok':'')+(bad!=null&&!okd?' is-bad':'')},
+    $('p',{class:'mcq__q',dir:'auto'},(qi+1)+'. '+q.q),
+    $('div',{class:'mcq__opts'},...q.opts.map((o,oi)=>{
+      const cls=okd?(oi===q.ok?' is-ok':' is-dim'):(bad===oi?' is-bad':'');
+      return $('button',{class:'mcq__opt'+cls,type:'button',disabled:okd?true:null,
+       onclick:()=>{if(oi===q.ok){st.q[qi]=true;delete st.q['x'+qi]}else st.q['x'+qi]=oi;save();const y=window.scrollY;render();window.scrollTo(0,y)}},
+       $('span',{class:'mcq__t',dir:'auto'},o))})),
+    (okd||bad!=null)?$('p',{class:'mcq__why',dir:'auto'},q.why):null));
+  });
+  box.replaceChildren(...kids)};
+ draw();
+ return box}
+
+function d0Task(day){
+ const st=d0st(day.id);
+ return $('div',{class:'d0task'+(st.t?' is-done':'')},
+  $('div',{class:'d0sec__head'},ic('clip','i--sm'),$('b',{},'مهمة عملية'),st.t?chip('خلصت','soft','check'):chip('مطلوبة','gold','lock')),
+  $('p',{class:'d0task__t',dir:'auto'},day.task.t),
+  $('ol',{class:'steps-list'},...day.task.steps.map(x=>$('li',{dir:'auto'},x))),
+  day.task.verify&&day.task.verify!=='—'?$('div',{class:'d0task__verify'},$('span',{},'اتأكد:'),$('code',{dir:'ltr'},day.task.verify)):null,
+  day.task.submit?$('p',{class:'hint',dir:'auto',style:'margin:8px 0 0'},'التسليم: '+day.task.submit):null,
+  $('div',{class:'d0task__f'},$('button',{class:'btn btn--sm'+(st.t?' btn--ghost':''),type:'button',onclick:()=>{st.t=!st.t;save();const y=window.scrollY;render();window.scrollTo(0,y)}},st.t?'✓ عملت المهمة':'علّم إنك عملت المهمة')))}
+
+function d0Iq(day){
+ return $('details',{class:'study d0iq'},$('summary',{},ic('book','i--sm'),'أسئلة مقابلة من نفس اليوم ('+day.iq.length+')'),
+  $('div',{class:'body'},...day.iq.map(q=>$('div',{class:'iq'},$('p',{class:'iq__q',dir:'auto'},q.q),$('p',{class:'iq__a',dir:'auto'},q.a)))))}
+
+function skipDay(day){
+ const st=d0st(day.id);st.q=st.q||{};
+ day.qs.forEach((_,i)=>{st.q[i]=true;delete st.q['x'+i]});
+ st.t=true;
+ day.vids.forEach(idx=>{const k=vkey(ARF,idx);const o=S.v[k]||(S.v[k]={});o.done=false;o.manual=true;delete o.watched});
+ save();const y=window.scrollY;render();window.scrollTo(0,y);
+ try{toast('عدّيت اليوم ده')}catch(e){}
+}
+function d0Day(day,di){
+ const done=d0dayDone(day),cur=(d0next()||{}).id===day.id,sk=!!S.d0skip;
+ const vidN=day.vids.filter((_,vi)=>d0vidDone(day,vi)).length;
+ const tag=done?chip('خلصت','soft','check'):cur?chip('دلوقتي','gold','flame'):chip('بعد كده','soft','lock');
+ return $('section',{class:'d0day'+(done?' is-done':'')+(cur?' is-now':''),id:'day-'+day.id},
+  $('div',{class:'d0day__head'},
+   $('span',{class:'d0day__n','aria-hidden':'true'},String(di+1)),
+   $('div',{class:'d0day__txt'},
+    $('p',{class:'d0day__k'},'اليوم '+(di+1)+' من '+D0.days.length+' · '+day.dur),
+    $('h2',{},day.t),
+    $('p',{class:'d0day__why',dir:'auto'},day.why),
+    done?null:$('button',{class:'linkbtn d0day__skip',type:'button',onclick:()=>skipDay(day)},'عارف اليوم ده كله — عدّيه')),
+   tag),
+  $('div',{class:'d0day__body'},
+   $('div',{class:'d0sec__head'},ic('play2','i--sm'),$('b',{},'الفيديوهات'),chip(vidN+'/'+day.vids.length,'soft')),
+   ...day.vids.map((_,vi)=>d0vRow(day,vi)),
+   d0Quiz(day),d0Task(day),d0Iq(day)))}
+
+function d0Gate(){
+ const d=d0done(),n=D0.days.length,fin=arfAll(),sk=!!S.d0skip,pct=Math.round(d/n*100);
+ const box=$('div',{class:'gate'+(fin?' is-open':'')},
   $('div',{class:'gate__top'},
    $('span',{class:'gate__ic'},ic(fin?'check':'lock')),
    $('div',{class:'gate__txt'},
-    $('h2',{},fin?'المرحلة صفر خلصت':'المرحلة صفر لسه مفتوحة'),
-    $('p',{class:'mut',dir:'auto'},fin?'مسار الأسابيع اتفتح. ابدأ من أول مرحلة، أو ارجع للخريطة.':'كل الأسابيع مقفولة لحد ما تخلّص الـ'+n+' فيديو دول. عارف اللي في الفيديو؟ اضغط "عارف ده" وعدّيه.'))),
-  $('div',{class:'week-stat'},$('b',{},d+'/'+n),$('span',{},'فيديو خلص')),
+    $('h2',{},fin?(sk?'المرحلة صفر متخطّاة':'المرحلة صفر خلصت'):'المرحلة صفر لسه مفتوحة'),
+    $('p',{class:'mut',dir:'auto'},fin?'مسار الأسابيع اتفتح. ابدأ من أول مرحلة، أو ارجع للخريطة.':'كل الأسابيع مقفولة لحد ما تخلّص '+n+' أيام المرحلة دي: فيديو وأسئلة ومهمة كل يوم.'))),
+  $('p',{class:'gate__count',dir:'rtl'},'خلصت '+d+' من '+n+' أيام'),
   $('div',{class:'bar','aria-hidden':'true'},$('i',{style:'width:'+pct+'%'})),
   $('div',{class:'gate__foot'},
    fin?$('button',{class:'btn',onclick:()=>go(ITEMS[0].id)},'ابدأ المسار من أول مرحلة',ic('left','i--sm')):null,
-   $('span',{class:'hint'},fin?'':'لو هتتفرج على الكل: حوالي 40 ساعة. اللي تعرفه بيتعدّى بضغطة.')))}
+   fin?null:$('span',{class:'hint'},'المرحلة كلها حوالي 40 ساعة على '+n+' أيام. مش لازم تتفرج على اللي انت عارفه.'),
+   fin?$('button',{class:'linkbtn',type:'button',onclick:()=>{S.d0skip=false;save();const y=window.scrollY;render();window.scrollTo(0,y)}},'رجّع المرحلة صفر'):null),
+  fin?null:$('div',{class:'gate__skip'},
+   $('button',{class:'linkbtn',type:'button',onclick:()=>{S.d0skip=true;save();const y=window.scrollY;render();window.scrollTo(0,y)}},'أنا عارف الأساس ده كله — تخطّى المرحلة صفر'),
+   $('span',{class:'hint'},'بتفتح المسار على طول، وتقدر ترجّعها في أي وقت.')));
+ return box}
+
 function viewARF(){
  window.scrollTo(0,0);
- const grid=$('div',{class:'argrid'},...ARF.videos.map((v,i)=>{
-  const done=vDone(ARF,i),st=S.v[vkey(ARF,i)]||{},watched=!!st.watched;
-  const mark=mode=>{const k=vkey(ARF,i);const o=S.v[k]||(S.v[k]={});
-   if(mode===false){delete o.manual;delete o.watched;o.done=false}
-   else{o.done=false;o.manual=mode==='known';o.watched=mode==='watched';if(!o.manual)delete o.manual;if(!o.watched)delete o.watched}
-   save();const y=window.scrollY;render();window.scrollTo(0,y)};
-  return $('div',{class:'arcard'+(done?' is-done':'')},
-   $('a',{class:'arcard__img',href:v.url,target:'_blank',rel:'noopener','aria-label':'افتح على يوتيوب: '+v.title},
-    v.vid?$('img',{src:'https://i.ytimg.com/vi/'+v.vid+'/hqdefault.jpg',alt:'',loading:'lazy',referrerpolicy:'no-referrer'}):null,
-    $('span',{class:'arcard__play'},ic('play2'))),
-   $('div',{class:'arcard__b'},
-    $('span',{class:'arcard__t',dir:'auto'},v.title),
-    $('span',{class:'arcard__n',dir:'auto'},v.note),
-    $('div',{class:'arcard__f'},done
-     ? $('div',{class:'arcard__done'},chip(watched?'خلصته':'عارف ده','soft','check'),$('button',{class:'linkbtn',type:'button',onclick:()=>mark(false)},'رجّع'))
-     : [$('button',{class:'btn btn--soft btn--sm',type:'button',onclick:()=>mark('known'),'aria-label':'عارف ده — علّم الفيديو خلص: '+v.title},'عارف ده'),
-        $('button',{class:'btn btn--ghost btn--sm',type:'button',onclick:()=>mark('watched'),'aria-label':'خلصت الفيديو ده: '+v.title},'خلصته')])))}));
+ const d=d0done(),n=D0.days.length,fin=arfAll(),sk=!!S.d0skip;
+ const vids=arfCount(),vtot=ARF.videos.length;
  page.append(crumb('المرحلة صفر'),
-  pageHead({eyebrow:'المرحلة صفر · DolfinED',title:ARF.title,sub:'القائمة العربية اللي بتبني الأساس قبل أي أسبوع: الملفات والشبكات ولينكس، Git وGitHub، YAML، Docker، Kubernetes، Terraform. مش لازم تتفرج على الكل، اللي تعرفه عدّيه.'}),
-  arfGate(),
-  callout('info','info',$('span',{dir:'auto'},'كل كارت بيفتح على يوتيوب في تاب جديد (3 فيديوهات بس بتشتغل جوه الصفحة، الباقي صاحب القناة مانع تشغيله بره يوتيوب). بعد ما تتفرج اضغط "خلصته". ولو عارف الفيديو، "عارف ده" بيعدّيه على طول.')),
-  grid,
-  $('div',{class:'actions'},$('a',{class:'btn btn--ghost',href:'https://www.youtube.com/playlist?list='+ARF.playlist,target:'_blank',rel:'noopener'},'افتح القائمة كاملة على يوتيوب')))}
+  pageHead({eyebrow:'المرحلة صفر · DolfinED',title:ARF.title,
+   sub:'الأساس العربي قبل أي أسبوع، مقسوم على '+n+' أيام: كل يوم فيديو (أو أكتر) وأسئلة سريعة ومهمة عملية وأسئلة مقابلة. مش لازم تتفرج على اللي انت عارفه.'}),
+  d0Gate(),
+  callout('info','info',$('span',{dir:'auto'},'الفيديوهات بتفتح على يوتيوب في تاب جديد، وأغلبها مش بتشتغل مدمجة جوه الصفحة. اتفرج وبعدين اضغط «خلصته». ولو عارف الفيديو، «عارف ده» بيعدّيه على طول.')),
+  $('div',{class:'d0days'},...D0.days.map(d0Day)),
+  $('div',{class:'actions'},$('a',{class:'btn btn--ghost',href:'https://www.youtube.com/playlist?list='+ARF.playlist,target:'_blank',rel:'noopener'},'افتح القائمة كاملة على يوتيوب')));
+ if(d0Focus){const el=document.getElementById('day-'+d0Focus);if(el)setTimeout(()=>scrollToEl(el),40);d0Focus=null}}
 
 function lockedWeek(it){
- const d=arfCount(),n=ARF.videos.length,pct=Math.round(d/n*100);
+ const d=d0done(),n=D0.days.length,pct=Math.round(d/n*100);
  page.append(crumb(it.type==='week'?['أسبوع ',bdi(it.id)]:it.title),
   pageHead({eyebrow:'مقفول',title:it.type==='week'?['أسبوع ',bdi(it.id),': ',it.title]:it.title,sub:'المرحلة دي بتفتح بعد اللي قبلها بالترتيب.'}),
   $('section',{class:'card card--deep lockpage'},
    $('span',{class:'done-card__badge'},ic('lock')),
-   $('div',{class:'done-card__txt'},$('h2',{},'لسه مقفول'),$('p',{class:'mut',dir:'auto'},'المرحلة صفر (الأساس العربي) لسه مفتوحة: '+d+' من '+n+' فيديو. أول ما تخلّصها، المسار كله بيفتح بالترتيب.')),
-   $('div',{class:'lockpage__bar'},$('div',{class:'bar','aria-hidden':'true'},$('i',{style:'width:'+pct+'%'})),$('p',{class:'hint',style:'margin:8px 0 0'},d+'/'+n+' فيديو')),
+   $('div',{class:'done-card__txt'},$('h2',{},'لسه مقفول'),$('p',{class:'mut',dir:'auto'},'المرحلة صفر (الأساس العربي) لسه مفتوحة. أول ما تخلّصها، المسار كله بيفتح بالترتيب.')),
+   $('div',{class:'lockpage__bar'},$('p',{class:'gate__count',dir:'rtl'},'خلصت '+d+' من '+n+' أيام'),$('div',{class:'bar','aria-hidden':'true'},$('i',{style:'width:'+pct+'%'}))),
    $('div',{class:'lockpage__acts'},
     $('button',{class:'btn btn--light',onclick:()=>go(ARF.id)},ic('book','i--sm'),'افتح المرحلة صفر'),
     $('button',{class:'btn btn--ghost-light',onclick:()=>go('')},'الخريطة'))))}
